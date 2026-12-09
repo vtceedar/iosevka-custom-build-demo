@@ -1,34 +1,49 @@
-# Put your custom build plans here
-
-[buildPlans.IosevkaCustomSample]
-family = "Iosevka Custom Sample"
-spacing = "normal"
+[buildPlans.IosevkaCustom]
+family = "Iosevka Custom"
+spacing = "fontconfig-mono"
 serifs = "sans"
 noCvSs = true
-exportGlyphNames = false
+exportGlyphNames = true
 
-[buildPlans.IosevkaCustomSample.weights.Regular]
+[buildPlans.IosevkaCustom.variants.design]
+one = "base-flat-top-serif"
+two = "curly-neck-serifed"
+three = "flat-top-serifed"
+four = "semi-open-non-crossing-serifed"
+five = "upright-flat-serifed"
+six = "closed-contour"
+seven = "straight-serifed-crossbar"
+eight = "two-circles"
+nine = "closed-contour"
+zero = "tall-slashed"
+tittle = "square"
+diacritic-dot = "square"
+punctuation-dot = "square"
+braille-dot = "square"
+ellipsis-density = "normal"
+asterisk = "turn-hex-low"
+underscore = "low"
+caret = "low"
+paren = "flat-arc"
+brace = "curly-flat-boundary"
+guillemet = "straight"
+number-sign = "slanted-open"
+ampersand = "upper-open"
+at = "compact"
+dollar = "slanted-through"
+cent = "slanted-through"
+lig-ltgteq = "slanted"
+lig-neq = "slightly-slanted-dotted"
+lig-equal-chain = "without-notch"
+lig-hyphen-chain = "without-notch"
+
+[buildPlans.IosevkaCustom.weights.Regular]
 shape = 400
 menu = 400
 css = 400
 
-[buildPlans.IosevkaCustomSample.weights.Bold]
-shape = 700
-menu = 700
-css = 700
-
-[buildPlans.IosevkaCustomSample.slopes.Upright]
-angle = 0
-shape = "upright"
-menu = "upright"
+[buildPlans.IosevkaCustom.widths.Normal]
+shape = 600
+menu = 5
 css = "normal"
 
-[buildPlans.IosevkaCustomSample.slopes.Italic]
-angle = 9.4
-shape = "italic"
-menu = "italic"
-css = "italic"
-
-# To enable TTC building, uncomment the following section and write your collect plans
-# [collectPlans.IosevkaCustomSample]
-# from = ["IosevkaCustomSample"]
