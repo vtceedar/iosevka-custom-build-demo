@@ -37,13 +37,15 @@ lig-neq = "slightly-slanted-dotted"
 lig-equal-chain = "without-notch"
 lig-hyphen-chain = "without-notch"
 
-[buildPlans.IosevkaCustom.weights.Regular]
-shape = 400
-menu = 400
-css = 400
-
 [buildPlans.IosevkaCustom.widths.Normal]
 shape = 600
 menu = 5
 css = "normal"
-
+[buildPlans.IosevkaCustom.weights.Regular]
+shape = 400
+menu = 400
+css = 400
+[buildPlans.IosevkaCustom.weights.Bold]
+shape = 700
+menu = 700
+css = 700
